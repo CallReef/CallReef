@@ -6,12 +6,21 @@ I build full-stack applications, AI integrations and reliable backend systems �
 
 Co-Founder at [FunctionFly](https://functionfly.com) — the shared execution network where AI agents discover, verify and pay for functions.
 
+## 🛤 Timeline
+
+**2021 — present · [FunctionFly](https://functionfly.com)** · Co-Founder
+Researching and developing the shared execution network for AI agents, where agents discover, verify and pay for functions. Pre-launch since January 2027.
+
+**2018 — 2021 · Crypto & NFT projects**
+Independent crypto and NFT work — on-chain projects, token tooling and NFT collections.
+
 ## 🔧 What I build
 
 - **SaaS platforms** — JWT/OAuth auth, role-based access control, multi-tenant teams, Stripe billing, admin dashboards
 - **Real-time systems** — WebSockets, Redis pub/sub, presence, typing indicators, read receipts, reconnection handling
 - **Data & analytics** — market data ingestion, Pandas/NumPy processing, interactive dashboards, CSV/PDF report exports
 - **Commerce** — product catalogs, cart & checkout, payments, order management
+- **Crypto & NFTs** — on-chain projects, token tooling and NFT collections (2018–2021)
 - **Platform** — Docker, GitHub Actions CI/CD, Alembic migrations, Redis, PostgreSQL
 
 ## 🚀 Featured projects
@@ -53,3 +62,4 @@ E-commerce store — product catalog with search, cart and checkout, Stripe paym
 - Website — [functionfly.com](https://functionfly.com)
 - Email — [bullishgem@gmail.com](mailto:bullishgem@gmail.com)
 - GitHub — [@CallReef](https://github.com/CallReef)
+
